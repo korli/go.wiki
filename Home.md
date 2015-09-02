@@ -212,6 +212,7 @@ If you're looking for services that support Go, here's a list to get you started
   - [NetBSD](NetBSD)
   - [OpenBSD](OpenBSD)
   - [FreeBSD](FreeBSD)
+  - [Haiku](Haiku)
   - [NativeClient](NativeClient)
 
 ## Release Specific Information
